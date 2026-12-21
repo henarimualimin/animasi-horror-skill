@@ -1,6 +1,6 @@
 # Animasi Horror Skill
 
-Skill profesional untuk membuat video **storytelling horror animasi** berdurasi 7–10 menit dengan bantuan AI agent (misalnya Muse) — dari riset topik, penulisan cerita orisinal, animasi berbasis kode lokal, narasi, subtitle karaoke, sampai thumbnail dan quality control sebelum upload.
+Skill profesional untuk membuat video **storytelling horror animasi** berdurasi 7–10 menit dengan bantuan AI agent (misalnya Muse) — dari riset topik, penulisan cerita orisinal, animasi berbasis kode lokal, narasi, subtitle karaoke, thumbnail, quality control, sampai **upload ke YouTube** (manual via YouTube Studio atau otomatis via API OAuth milikmu sendiri).
 
 > **Tools ini terbuka untuk dikembangkan.** Kamu bebas memodifikasi, memperluas, dan menyesuaikannya dengan gaya channel, bahasa, karakter, maupun pipeline produksimu sendiri. Lihat bagian [Kustomisasi & Pengembangan](#kustomisasi--pengembangan).
 
@@ -15,6 +15,7 @@ Skill profesional untuk membuat video **storytelling horror animasi** berdurasi 
 - **Subtitle karaoke** — kata yang sedang diucapkan tersorot, sinkron dengan audio final.
 - **Thumbnail custom wajib** — satu figur/anomali besar, teks judul singkat terbaca di ukuran kecil.
 - **Checklist QC & channel** — gerbang kualitas sebelum upload dan checklist kesiapan channel profesional.
+- **Upload YouTube** — persiapan metadata lengkap (judul, deskripsi, tag, thumbnail custom, label konten AI/sintetis, kategori, audiens, privasi/jadwal), dua jalur upload (YouTube Studio manual atau YouTube Data API dengan OAuth milik pengguna sendiri + re-auth berkala bila token kedaluwarsa), verifikasi setelah upload, dan aturan anti-duplikat bila status upload tidak pasti. Generik untuk channel pengguna mana pun.
 
 ## Cara Pakai
 
@@ -60,7 +61,8 @@ animasi-horror-skill/
 6. **Audio** — narasi digenerate dengan TTS bawaan Muse (satu suara narator tetap, tempo 130–140 kata/menit, durasi diukur setelah generate) + ambient horror ±8 dB di bawah suara.
 7. **Subtitle karaoke** — sinkron ke audio final, bukan ke draf.
 8. **Thumbnail** — custom, satu fokus visual, teks besar.
-9. **QC & upload** — jalankan checklist di `SKILL.md`, baru publikasikan.
+9. **QC** — jalankan checklist di `SKILL.md` sampai lolos semua.
+10. **Upload YouTube** — siapkan judul, deskripsi, tag, thumbnail custom, label konten AI/sintetis, kategori, audiens (umumnya bukan dibuat untuk anak-anak), dan privasi/jadwal; upload lewat YouTube Studio atau API OAuth milikmu sendiri; verifikasi video tampil, thumbnail terpasang, dan label benar; jangan upload ulang bila status tidak pasti (cek Studio dulu agar tidak duplikat).
 
 Detail lengkap tiap tahap ada di [`SKILL.md`](SKILL.md).
 

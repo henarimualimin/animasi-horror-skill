@@ -1,6 +1,6 @@
 ---
 name: animasi-horror-skill
-description: Playbook profesional membuat video storytelling horror animasi 7-10 menit — riset topik horror dunia, cerita orisinal, naskah, scene padat, animasi kode lokal, audio bersih + ambient, subtitle karaoke, thumbnail custom, dan QC sebelum upload. Gunakan saat diminta membuat episode horror animasi, cerita horror narasi, atau mengembangkan pipeline konten horror.
+description: Playbook profesional membuat video storytelling horror animasi 7-10 menit — riset topik horror dunia, cerita orisinal, naskah, scene padat, animasi kode lokal, audio bersih + ambient, subtitle karaoke, thumbnail custom, QC, dan upload YouTube. Gunakan saat diminta membuat episode horror animasi, cerita horror narasi, mengupload episode ke YouTube, atau mengembangkan pipeline konten horror.
 ---
 
 # Animasi Horror Skill
@@ -141,7 +141,58 @@ Jalankan semua; satu gagal berarti perbaiki dulu:
 - [ ] Label konten AI/sintetis sesuai kebijakan platform.
 - [ ] Tonton sekali penuh tanpa skip sebelum publikasi.
 
-## 11. Checklist Channel Profesional (Generik)
+## 11. Upload YouTube
+
+Upload hanya setelah QC di bagian 10 lolos semua. Bagian ini generik untuk channel milik pengguna mana pun; selalu upload ke channel yang memang dimiliki/diizinkan pengguna.
+
+### Persiapan sebelum upload
+
+Siapkan dan periksa ulang semuanya sebelum menekan tombol upload:
+
+- **File video final** — versi master yang sudah di-QC penuh, bukan draf/preview.
+- **Judul** — spesifik, memancing penasaran tanpa clickbait menipu, tanpa typo.
+- **Deskripsi** — ringkasan 2–3 kalimat, konteks folklor, ajakan berkomentar, hashtag relevan secukupnya.
+- **Tag/kata kunci** — relevan dengan genre, makhluk/tema, dan bahasa target.
+- **Thumbnail custom** — file thumbnail final siap pasang (lihat bagian 8); jangan mengandalkan frame otomatis YouTube.
+- **Label konten AI/sintetis** — nyalakan pengungkapan konten yang diubah/dihasilkan AI bila narasi/visual dihasilkan AI, sesuai kebijakan YouTube yang berlaku.
+- **Kategori** — pilih kategori yang sesuai isi (mis. Hiburan).
+- **Audiens** — tetapkan apakah video dibuat untuk anak-anak atau bukan; untuk horror storytelling umumnya **bukan dibuat untuk anak-anak**, sesuaikan dengan isi sebenarnya dan aturan platform.
+- **Privasi & jadwal** — tentukan publik langsung, tidak publik/unlisted untuk peninjauan dulu, atau terjadwal (premiere/jadwal tayang) dengan tanggal-jam dan zona waktu yang jelas.
+- **Bahasa & subtitle** — isi bahasa video; unggah file subtitle terpisah bila tersedia selain subtitle yang sudah terbakar di video.
+
+### Jalur upload
+
+Pilih salah satu, sesuai kebutuhan:
+
+1. **YouTube Studio (manual)** — masuk dengan akun pemilik channel, unggah file final, isi semua metadata di atas, pasang thumbnail custom, atur label AI, kategori, audiens, dan privasi/jadwal, lalu publikasikan atau jadwalkan.
+2. **YouTube Data API (otomatis)** — gunakan proyek dan kredensial OAuth **milik pengguna sendiri**; simpan kredensial/token di tempat aman di luar repo (jangan pernah commit token, client secret, atau file kredensial ke Git). Minta izin (scope) seminimal mungkin, cukup untuk upload dan membaca status video sendiri.
+
+Catatan API/OAuth:
+
+- Token akses berumur pendek dan token refresh bisa kedaluwarsa/dicabut; bila upload gagal karena otorisasi, lakukan **re-auth berkala** oleh pemilik akun (login dan setujui ulang), lalu coba lagi sekali.
+- Perhatikan kuota API harian proyekmu; upload video memakan kuota besar, jadi jadwalkan upload agar tidak menabrak batas.
+- Jangan membagikan kredensial ke orang lain atau menempelkannya di chat/dokumen publik.
+
+### Verifikasi setelah upload
+
+Jangan menganggap selesai hanya dari pesan "upload berhasil". Periksa:
+
+- [ ] Video benar-benar tampil di channel yang dituju (buka halaman video/profil channel).
+- [ ] Thumbnail custom terpasang, bukan frame otomatis.
+- [ ] Judul, deskripsi, dan tag tampil persis seperti disiapkan, tanpa typo.
+- [ ] Label konten AI/sintetis tampil benar.
+- [ ] Kategori dan pengaturan audiens sesuai.
+- [ ] Privasi/jadwal benar: publik, unlisted, atau terjadwal pada jam yang dimaksud.
+- [ ] Putar beberapa detik awal, tengah, dan akhir: gambar, narasi, ambient, dan subtitle normal.
+- [ ] Catat tautan video di log episode (tanggal, negara, tema, judul, suara narator, tautan).
+
+### Bila status tidak pasti
+
+- Bila upload terputus, timeout, atau hasilnya tidak jelas, **jangan langsung upload ulang** — video pertama mungkin sudah masuk dan upload kedua menjadi duplikat.
+- Periksa dulu daftar video/draf di YouTube Studio (atau status lewat API) untuk memastikan apakah video sudah ada, masih memproses, atau benar-benar gagal.
+- Upload ulang hanya bila terbukti video belum ada/gagal total; bila duplikat terlanjur terjadi, hapus/privatkan salah satunya setelah memastikan mana yang benar.
+
+## 12. Checklist Channel Profesional (Generik)
 
 - Nama, banner, dan foto profil konsisten satu identitas visual.
 - Bio/deskripsi channel menjelaskan genre secara luas (storytelling horror dunia), bukan terikat satu episode.
