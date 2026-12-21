@@ -4,6 +4,12 @@ Skill profesional untuk membuat video **storytelling horror animasi** berdurasi 
 
 > **Tools ini terbuka untuk dikembangkan.** Kamu bebas memodifikasi, memperluas, dan menyesuaikannya dengan gaya channel, bahasa, karakter, maupun pipeline produksimu sendiri. Lihat bagian [Kustomisasi & Pengembangan](#kustomisasi--pengembangan).
 
+## Demo 30 Detik
+
+Tonton contoh hasil animasi horror, narasi TTS Muse, ambient, dan subtitle karaoke langsung di GitHub:
+
+▶️ **[Putar demo-30-detik.mp4](examples/demo-30-detik.mp4)**
+
 ## Fitur
 
 - **Rotasi topik dunia** — horror dari berbagai negara dan tema, dirotasi agar tidak berulang.
