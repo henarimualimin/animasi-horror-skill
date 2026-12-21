@@ -7,7 +7,11 @@
 
 ## Narasi
 
-- Rekam/TTS dalam keadaan kering: **tanpa echo, tanpa reverb**, tanpa efek ruangan besar.
+- **Sumber narasi utama: TTS bawaan Muse.** Fitur text-to-speech Muse sudah tersedia; berikan naskah final ke Muse dan minta audio narasi dalam bahasa naskah, tempo tenang, jeda antar kalimat wajar. Tidak perlu layanan TTS eksternal atau API key terpisah.
+- Pilih satu suara narator bawaan Muse yang cocok untuk horror storytelling (tenang dan jelas) sebagai identitas tetap; catat nama suaranya tiap episode.
+- Hasil TTS dalam keadaan kering: **tanpa echo, tanpa reverb**, tanpa efek ruangan besar.
+- Setelah generate, ukur durasi audio asli dan hitung kata/menit; target 130–140 wpm. Bila meleset, revisi naskah/jeda dan generate ulang, bukan time-stretch ekstrem.
+- Fallback bila suara pilihan tidak tersedia: gunakan suara bawaan Muse lain yang karakternya paling dekat, generate ulang seluruh narasi dengan suara tersebut, dan catat pergantiannya.
 - Samakan level antar kalimat; kompres ringan bila perlu agar bisikan tetap terdengar dan teriakan tidak pecah.
 - Tempo 130–140 kata/menit. Jangan mempercepat dengan time-stretch; atur dari naskah dan jeda.
 - Satu suara narator tetap sebagai identitas; catat suara yang dipakai tiap episode.

@@ -98,7 +98,11 @@ Resep lengkap: `references/audio-mixing.md`. Ringkasnya:
 - **Ambient horror:** bassy dan gelap, sekitar **8 dB di bawah suara**; naikkan hanya di jeda narasi.
 - **SFX hemat:** ketukan, derit, bisikan dipakai pada momen kunci, bukan terus-menerus.
 - **Loudness akhir:** konsisten antar episode; periksa dengan headphone dan speaker HP.
-- Jika memakai TTS: pilih satu suara narator tetap sebagai identitas; siapkan suara cadangan bila layanan utama gagal, dan catat suara yang dipakai tiap episode.
+- **TTS utama: bawaan Muse.** Fitur text-to-speech Muse sudah tersedia, jadi narasi digenerate langsung lewat Muse tanpa layanan TTS eksternal/API key terpisah.
+- **Cara pakai:** berikan naskah final ke Muse, minta dibacakan/digenerate sebagai audio narasi dengan bahasa naskah (mis. Indonesia), satu suara narator tetap sebagai identitas channel, tempo tenang 130–140 kata/menit, jeda antar kalimat wajar, tanpa echo/reverb. Minta file audio hasilnya, lalu pakai file itu sebagai audio final.
+- **Pilih suara:** pilih suara narator yang cocok dengan genre horror storytelling (tenang, jelas, tidak terburu-buru; perempuan atau laki-laki sesuai identitas channel), lalu konsisten memakai suara yang sama tiap episode dan catat nama suaranya di log episode.
+- **Ukur durasi:** setelah generate, ukur durasi audio asli dan hitung kata/menit (jumlah kata ÷ menit). Target 130–140 wpm dan total 7–10 menit; bila meleset, revisi panjang naskah/jeda dan generate ulang — jangan time-stretch ekstrem.
+- **Fallback:** bila suara pilihan tidak tersedia/gagal digenerate, pakai suara bawaan Muse lain yang paling dekat karakternya, generate ulang seluruh narasi dengan suara itu (jangan campur dua suara dalam satu episode), dan catat pergantiannya di log.
 
 ## 7. Subtitle Karaoke
 

@@ -11,7 +11,7 @@ Skill profesional untuk membuat video **storytelling horror animasi** berdurasi 
 - **Format teruji** — naskah 950–1.350 kata, durasi 7–10 menit, tempo narasi tenang 130–140 kata/menit.
 - **Scene padat** — setiap beat narasi punya visual: figur, anomali, atau perubahan suasana di layar.
 - **Animasi kode lokal** — visual dirender dari kode (gaya 3D sederhana), tanpa biaya generate video per episode.
-- **Audio bersih** — suara narator jernih tanpa echo/reverb, ambient horror bassy di bawah suara.
+- **Audio bersih** — narasi memakai **TTS bawaan Muse** (fitur sudah tersedia, tanpa layanan TTS eksternal/API key terpisah), suara jernih tanpa echo/reverb, ambient horror bassy di bawah suara.
 - **Subtitle karaoke** — kata yang sedang diucapkan tersorot, sinkron dengan audio final.
 - **Thumbnail custom wajib** — satu figur/anomali besar, teks judul singkat terbaca di ukuran kecil.
 - **Checklist QC & channel** — gerbang kualitas sebelum upload dan checklist kesiapan channel profesional.
@@ -57,7 +57,7 @@ animasi-horror-skill/
 3. **Naskah** — 950–1.350 kata, kalimat pendek, jeda antar kalimat wajar.
 4. **Scene list** — pecah naskah per beat; tiap beat ada figur/anomali visual.
 5. **Animasi** — render scene dari kode lokal, gaya konsisten antar episode.
-6. **Audio** — narasi TTS/rekaman bersih + ambient horror ±8 dB di bawah suara.
+6. **Audio** — narasi digenerate dengan TTS bawaan Muse (satu suara narator tetap, tempo 130–140 kata/menit, durasi diukur setelah generate) + ambient horror ±8 dB di bawah suara.
 7. **Subtitle karaoke** — sinkron ke audio final, bukan ke draf.
 8. **Thumbnail** — custom, satu fokus visual, teks besar.
 9. **QC & upload** — jalankan checklist di `SKILL.md`, baru publikasikan.
