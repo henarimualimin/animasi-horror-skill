@@ -1,6 +1,6 @@
 ---
 name: animasi-horror-skill
-description: Playbook profesional membuat video storytelling horror animasi 7-10 menit — riset topik horror dunia, cerita orisinal, naskah, scene padat, animasi kode lokal, audio bersih + ambient, subtitle karaoke, thumbnail custom, QC, dan upload YouTube. Gunakan saat diminta membuat episode horror animasi, cerita horror narasi, mengupload episode ke YouTube, atau mengembangkan pipeline konten horror.
+description: Playbook profesional membuat video storytelling horror animasi 7-10 menit sekelas demo 30 detik di README — karakter full-body jelas, sendi bergerak, ekspresi terbaca, sosok horror jelas, kamera sinematik, lighting/shadow/fog — plus riset topik horror dunia, cerita orisinal, naskah, scene padat, animasi kode lokal (Three.js/WebGL), audio bersih + ambient, subtitle karaoke, thumbnail custom, QC frame, dan upload YouTube. Gunakan saat diminta membuat episode horror animasi, cerita horror narasi, mengupload episode ke YouTube, atau mengembangkan pipeline konten horror.
 ---
 
 # Animasi Horror Skill
@@ -9,13 +9,27 @@ Playbook lengkap produksi video storytelling horror animasi. Ikuti tahapannya be
 
 Skill ini generik dan terbuka untuk dikembangkan: sesuaikan gaya visual, bahasa, suara, dan pipeline dengan kebutuhan kreator, selama prinsip intinya dipertahankan (cerita orisinal, scene padat, audio bersih, subtitle sinkron, thumbnail custom, QC).
 
+## Patokan Kualitas Minimum: Demo 30 Detik
+
+Video demo 30 detik di README repo ini adalah **patokan kualitas minimum**, bukan contoh asal jadi. **Demo itu bukan durasi target** — durasi episode tetap **7–10 menit**; yang ditiru dari demo adalah kualitas animasi dan kejelasan karakternya, dipertahankan sepanjang episode penuh. Setiap episode yang dibuat dengan skill ini wajib **sekelas atau lebih baik** dari demo itu:
+
+- Karakter utama **full-body terbaca jelas**: kepala, wajah, rambut, badan, tangan, kaki, pakaian, dan sepatu terlihat utuh.
+- Karakter **bergerak hidup**: jalan, berhenti, menoleh, mundur, lari, dan bereaksi takut — bukan figur diam yang digeser.
+- **Ekspresi wajah terbaca** dari jarak kamera normal (takut, kaget, curiga).
+- **Sosok horror jelas**: siluet, wajah, dan geraknya terbaca, bukan sekadar bayangan buram.
+- Kamera sinematik (tracking, push-in, shake ringan), lighting terarah, shadow, fog, dan vignette.
+- Subtitle karaoke sinkron dan ambient mendukung narasi.
+
+Bila hasil render di bawah patokan ini — karakter kecil/buram/kaku, pose aneh, badan terpotong, wajah tidak terbaca — **tolak dan iterasi ulang** sampai lolos. Jangan upload hasil di bawah standar demo.
+
 ## Prinsip Inti
 
 1. **Cerita orisinal selalu.** Terinspirasi folklor/legenda umum boleh; menyalin creepypasta, naskah, atau karya kreator lain tidak.
 2. **Visual tidak pernah kosong.** Setiap beat narasi punya figur, anomali, atau perubahan di layar.
-3. **Audio adalah separuh horror.** Narasi bersih dan dekat; ambient mendukung, tidak menutupi.
-4. **Sinkronisasi dari audio final.** Subtitle dan timing scene mengikuti audio yang benar-benar dipakai.
-5. **QC sebelum upload, bukan sesudah.** Thumbnail, judul, deskripsi, dan label konten dicek sebelum publikasi.
+3. **Karakter jelas dan hidup.** Full-body terbaca, proporsi manusia wajar, sendi bergerak, ekspresi terbaca — sekelas demo 30 detik, tidak kurang.
+4. **Audio adalah separuh horror.** Narasi bersih dan dekat; ambient mendukung, tidak menutupi.
+5. **Sinkronisasi dari audio final.** Subtitle dan timing scene mengikuti audio yang benar-benar dipakai.
+6. **QC sebelum upload, bukan sesudah.** Thumbnail, judul, deskripsi, dan label konten dicek sebelum publikasi.
 
 ## 1. Riset & Rotasi Topik
 
@@ -79,16 +93,52 @@ Aturan scene padat:
 
 Template siap pakai: `examples/template-scene-list.md`.
 
-## 5. Animasi Kode Lokal
+## 5. Animasi Kode Lokal — Standar Profesional (Wajib)
 
-- Render visual dari kode (mis. canvas/WebGL/3D sederhana) agar biaya per episode mendekati nol dan gaya konsisten.
-- Gaya acuan: figur 3D sederhana, pencahayaan gelap terarah, kabut/partikel, gerakan halus (napas, goyangan, langkah lambat).
-- Konsistensi karakter: proporsi, warna pakaian, dan ciri tokoh sama antar scene dan antar episode bila seri.
-- Gerakan kamera lambat dan disengaja; hindari guncangan acak yang melelahkan mata.
-- Render pada resolusi target platform (mis. 1920×1080) dan periksa frame contoh sebelum render penuh.
-- Simpan preset scene (lokasi, figur, pencahayaan) agar bisa dipakai ulang dan dikembangkan.
+Render visual dari kode lokal (Three.js/WebGL atau canvas 3D) agar biaya per episode mendekati nol, gaya konsisten, dan tidak tergantung kuota generate video. Detail teknis: `references/animasi-karakter.md`.
 
-Pengembangan yang dianjurkan: library lokasi, variasi figur folklor per negara, sistem partikel cuaca, dan preset kamera.
+Standar berikut **wajib**, bukan saran. Hasil di bawah ini ditolak dan diiterasi ulang:
+
+### Karakter utama full-body jelas
+
+- Karakter terbaca **full-body** di mayoritas shot: kepala, wajah, rambut, badan, kedua tangan, kedua kaki, pakaian, dan sepatu terlihat utuh, tidak terpotong frame tanpa alasan sinematik yang jelas.
+- **Proporsi manusia wajar** (gaya stylized boleh, tapi kepala/badan/tangan/kaki seimbang); tidak ada anggota badan melayang, menyatu, atau berbalik arah.
+- Identitas visual konsisten antar scene: wajah, gaya rambut, warna/model pakaian, tas/aksesori, dan sepatu sama sepanjang episode.
+- Karakter cukup besar di frame agar wajah dan bahasa tubuh terbaca di layar HP; jangan menaruh tokoh kecil jauh di latar sebagai shot utama.
+
+### Sendi dan gerakan hidup
+
+- Rig/struktur sendi minimal: **bahu–siku–pergelangan** dan **pinggul–lutut–ankle**, plus leher/kepala dan pinggang. Tangan dan kaki tidak boleh kaku seperti papan.
+- Animasi gerak wajib dikuasai: **jalan** (ayunan tangan/kaki berlawanan, bobbing badan), **berhenti mendadak**, **menoleh ke belakang**, **mundur ketakutan** (tangan terangkat), **lari**, dan **reaksi takut** (tersentak, menutup mulut, gemetar halus).
+- Gerakan sekunder: rambut dan pakaian/aksesori mengikuti gerak, napas terlihat saat diam, langkah kaki menyentuh lantai (tidak melayang/menembus lantai).
+- Transisi antar aksi halus (easing), tidak patah/teleport antar pose.
+
+### Ekspresi wajah
+
+- Wajah punya fitur terbaca: mata, alis, mulut. Ekspresi berubah mengikuti beat: normal → curiga → takut → panik.
+- Saat menoleh/reaksi, wajah diarahkan cukup ke kamera agar ekspresi terbaca; jangan menyembunyikan wajah di momen kunci.
+
+### Sosok horror jelas
+
+- Figur horror terbaca siluet dan detailnya: tinggi/bentuk tubuh, rambut/wajah, lengan, dan cara bergerak (mendekat, meraih, muncul di cermin/pintu).
+- Kemunculan bertahap: bayangan/siluet samar → lebih jelas → pertemuan langsung di klimaks. Jangan hanya asap/bayangan buram sepanjang episode.
+- Kontras visual dengan tokoh utama (warna, cahaya, ukuran) agar penonton langsung paham ancamannya.
+
+### Scene padat, kamera, dan cahaya
+
+- **Setiap beat ada visual**: tokoh beraksi, anomali berubah, atau kamera bergerak bermakna. Tidak ada layar kosong/statis.
+- Kamera sinematik dan disengaja: **tracking** mengikuti tokoh, **push-in** perlahan saat tegang, **shake ringan** hanya di momen kaget/klimaks, variasi wide/medium/close-up.
+- **Lighting terarah** (lampu gantung, cahaya bulan/jendela, senter), **shadow** yang menempel masuk akal, **fog** untuk kedalaman, **vignette** halus. Gelap boleh, tapi tokoh dan sosok horror tetap terbaca — gelap bukan alasan gambar buram.
+- Lingkungan punya detail pendukung cerita (pintu, cermin, jendela, properti) dan berubah mengikuti eskalasi (lampu berkedip/padam satu per satu, pintu terbuka sendiri).
+
+### Render dan QC frame
+
+- Render resolusi target platform (1920×1080 untuk landscape; minimal 1280×720), frame rate konsisten (24/30 fps).
+- Sebelum render penuh episode 7–10 menit, render dan periksa **frame QC di awal, tengah, dan akhir** tiap scene/beat kunci. Lihat gambarnya benar-benar, jangan hanya percaya kode.
+- **Tolak dan iterasi** bila ditemukan: karakter kecil/buram/kaku, pose aneh, badan terpotong, wajah tidak terbaca, sendi menekuk salah, kaki melayang, sosok horror tidak jelas, atau pencahayaan menenggelamkan subjek.
+- Simpan preset karakter/scene/lighting agar kualitas konsisten dan bisa dipakai ulang antar episode.
+
+Pengembangan yang dianjurkan: library lokasi, variasi figur folklor per negara, sistem partikel cuaca, preset kamera, dan rig karakter yang makin ekspresif — selama standar minimum di atas tidak turun.
 
 ## 6. Audio
 
@@ -133,7 +183,11 @@ Jalankan semua; satu gagal berarti perbaiki dulu:
 
 - [ ] Naskah orisinal, tidak menyalin karya orang lain.
 - [ ] Durasi 7–10 menit, tempo narasi tenang dan konsisten.
+- [ ] Durasi episode 7–10 menit (demo 30 detik hanya patokan kualitas, bukan durasi target).
 - [ ] Tidak ada beat visual kosong; figur/anomali muncul berkala.
+- [ ] Kualitas animasi sekelas demo 30 detik: karakter full-body jelas, proporsi wajar, sendi bergerak, ekspresi terbaca.
+- [ ] Frame QC awal/tengah/akhir sudah dilihat: tidak ada karakter kecil/buram/kaku, pose aneh, atau badan terpotong.
+- [ ] Sosok horror jelas, kamera/lighting/shadow/fog mendukung dan subjek tetap terbaca.
 - [ ] Narasi bersih tanpa echo; ambient tidak menutupi suara.
 - [ ] Subtitle karaoke sinkron di awal/tengah/akhir.
 - [ ] Thumbnail custom terpasang dan terbaca ukuran kecil.
