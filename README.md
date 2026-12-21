@@ -8,7 +8,9 @@ Skill profesional untuk membuat video **storytelling horror animasi** berdurasi 
 
 Tonton contoh hasil animasi horror, narasi TTS Muse, ambient, dan subtitle karaoke langsung di GitHub:
 
-▶️ **[Putar demo-30-detik.mp4](examples/demo-30-detik.mp4)**
+
+https://github.com/user-attachments/assets/9f7da154-c012-4f5d-8f46-8233d399805f
+
 
 ## Fitur
 
