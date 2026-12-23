@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/d5642a2d-ed5f-47c4-baaf-fe7dfdfb4054
 ## Fitur
 
 - **Rotasi topik dunia** — horror dari berbagai negara dan tema, dirotasi agar tidak berulang.
-- **Cerita orisinal** — naskah ditulis dari nol, bukan menyalin creepypasta atau karya orang lain.
+- **Cerita orisinal** — naskah ditulis dari nol, bukan menyalin karya orang lain.
 - **Format teruji** — naskah 950–1.350 kata, durasi 7–10 menit, tempo narasi tenang 130–140 kata/menit.
 - **Scene padat** — setiap beat narasi punya visual: figur, anomali, atau perubahan suasana di layar.
 - **Animasi profesional sekelas demo** — karakter full-body terbaca (kepala/wajah/rambut/badan/tangan/kaki/pakaian/sepatu), proporsi wajar, sendi bahu–siku–pergelangan dan pinggul–lutut–ankle bergerak, animasi jalan/menoleh/mundur/lari/reaksi takut, ekspresi wajah, sosok horror jelas, kamera tracking/push-in/shake ringan, lighting/shadow/fog/vignette. Dirender dari kode lokal (Three.js/WebGL), tanpa biaya generate video per episode. Hasil di bawah standar demo ditolak dan diiterasi ulang.

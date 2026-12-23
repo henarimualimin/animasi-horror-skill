@@ -24,7 +24,7 @@ Bila hasil render di bawah patokan ini — karakter kecil/buram/kaku, pose aneh,
 
 ## Prinsip Inti
 
-1. **Cerita orisinal selalu.** Terinspirasi folklor/legenda umum boleh; menyalin creepypasta, naskah, atau karya kreator lain tidak.
+1. **Cerita orisinal selalu.** Terinspirasi folklor/legenda umum boleh; menyalin naskah atau karya kreator lain tidak.
 2. **Visual tidak pernah kosong.** Setiap beat narasi punya figur, anomali, atau perubahan di layar.
 3. **Karakter jelas dan hidup.** Full-body terbaca, proporsi manusia wajar, sendi bergerak, ekspresi terbaca — sekelas demo 30 detik, tidak kurang.
 4. **Audio adalah separuh horror.** Narasi bersih dan dekat; ambient mendukung, tidak menutupi.
